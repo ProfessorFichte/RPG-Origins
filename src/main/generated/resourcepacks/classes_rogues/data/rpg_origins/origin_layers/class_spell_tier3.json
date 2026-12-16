@@ -1,0 +1,34 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier3.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:rogues/rogue"
+      },
+      "origins": [
+        "rpg_origins:rogues/spell/shadow_step",
+        "rpg_origins:rogues/spell/bear_trap"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:rogues/warrior"
+      },
+      "origins": [
+        "rpg_origins:rogues/spell/charge",
+        "rpg_origins:rogues/spell/shout"
+      ]
+    }
+  ],
+  "replace": false
+}

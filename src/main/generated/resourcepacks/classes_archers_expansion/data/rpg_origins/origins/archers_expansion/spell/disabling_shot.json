@@ -1,0 +1,25 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.spell_choice.description",
+    "with": [
+      "3",
+      {
+        "translate": "origin.rpg_origins.archers_expansion.deadeye.name"
+      }
+    ]
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "archers_expansion:item/spell_scroll/deadeye"
+    },
+    "id": "spell_engine:spell_scroll"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "spell.archers_expansion.disabling_shot.name"
+  },
+  "order": 0,
+  "powers": [
+    "rpg_origins:archers_expansion/spell/disabling_shot"
+  ]
+}

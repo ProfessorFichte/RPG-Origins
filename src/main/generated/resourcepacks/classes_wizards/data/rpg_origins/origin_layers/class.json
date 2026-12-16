@@ -1,0 +1,17 @@
+{
+  "gui_title": {
+    "choose_origin": {
+      "translate": "layer.rpg_origins.class.choose"
+    }
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class.name"
+  },
+  "order": 5,
+  "origins": [
+    "rpg_origins:wizards/arcane",
+    "rpg_origins:wizards/fire",
+    "rpg_origins:wizards/frost"
+  ],
+  "replace": false
+}

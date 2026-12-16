@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.wizards.fire_breath.description"
+  },
+  "name": {
+    "translate": "spell.wizards.fire_breath.name"
+  },
+  "provide_spell": {
+    "spell_id": "wizards:fire_breath"
+  }
+}

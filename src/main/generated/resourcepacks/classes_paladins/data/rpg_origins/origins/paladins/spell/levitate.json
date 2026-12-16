@@ -1,0 +1,25 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.spell_choice.description",
+    "with": [
+      "2",
+      {
+        "translate": "origin.rpg_origins.paladins.priest.name"
+      }
+    ]
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "paladins:item/spell_scroll/priest"
+    },
+    "id": "spell_engine:spell_scroll"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "spell.paladins.levitate.name"
+  },
+  "order": 0,
+  "powers": [
+    "rpg_origins:paladins/spell/levitate"
+  ]
+}

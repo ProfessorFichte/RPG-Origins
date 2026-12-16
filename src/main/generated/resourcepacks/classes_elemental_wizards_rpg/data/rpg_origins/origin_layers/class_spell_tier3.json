@@ -1,0 +1,45 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier3.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/aqua"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/aqua_springwater",
+        "rpg_origins:elemental_wizards_rpg/spell/aqua_hydro_beam"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/terra"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/terra_drip_circle",
+        "rpg_origins:elemental_wizards_rpg/spell/terra_shattering_stone"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/wind"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/wind_updraft",
+        "rpg_origins:elemental_wizards_rpg/spell/wind_windfield"
+      ]
+    }
+  ],
+  "replace": false
+}

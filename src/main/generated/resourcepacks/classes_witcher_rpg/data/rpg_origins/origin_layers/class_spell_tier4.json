@@ -1,0 +1,35 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier4.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:witcher_rpg/signs"
+      },
+      "origins": [
+        "rpg_origins:witcher_rpg/spell/yrden_magic_trap",
+        "rpg_origins:witcher_rpg/spell/axii_puppet",
+        "rpg_origins:witcher_rpg/spell/quen_active_shield"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:witcher_rpg/fencing"
+      },
+      "origins": [
+        "rpg_origins:witcher_rpg/spell/rend",
+        "rpg_origins:witcher_rpg/spell/whirl"
+      ]
+    }
+  ],
+  "replace": false
+}

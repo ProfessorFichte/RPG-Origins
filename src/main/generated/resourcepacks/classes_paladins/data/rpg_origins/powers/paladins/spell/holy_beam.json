@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.paladins.holy_beam.description"
+  },
+  "name": {
+    "translate": "spell.paladins.holy_beam.name"
+  },
+  "provide_spell": {
+    "spell_id": "paladins:holy_beam"
+  }
+}

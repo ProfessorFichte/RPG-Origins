@@ -1,0 +1,45 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier2.name"
+  },
+  "order": 10,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/deadeye"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/fast_shot",
+        "rpg_origins:archers_expansion/spell/bouncing_arrow"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/tundra_hunter"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/frozen_shot",
+        "rpg_origins:archers_expansion/spell/frozen_pact"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/war_archer"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/dual_shot",
+        "rpg_origins:archers_expansion/spell/smoldering_arrow"
+      ]
+    }
+  ],
+  "replace": false
+}

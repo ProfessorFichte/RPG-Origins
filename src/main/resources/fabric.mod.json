@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "rpg_origins",
+	"version": "${version}",
+	"name": "RPG Series Class Origins",
+	"description": "Origins classes for the RPG Series and RPG Series Plus mods, granting spells via Origins x Spell Engine.",
+	"authors": [
+		"Fichte"
+	],
+	"license": "MIT",
+	"icon": "assets/rpg_origins/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.rpg_origins.RPGOrigins"
+		],
+		"fabric-datagen": [
+			"com.rpg_origins.datagen.RPGOriginsDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"origins_se": ">=1.0.0",
+		"origins": ">=1.13.0-pre.2",
+		"spell_engine": ">=1.10.9 <1.11"
+	},
+	"suggests": {
+		"wizards": "*",
+		"paladins": "*",
+		"rogues": "*",
+		"archers": "*",
+		"archers_expansion": "*",
+		"bards_rpg": "*",
+		"berserker_rpg": "*",
+		"elemental_wizards_rpg": "*",
+		"forcemaster_rpg": "*",
+		"witcher_rpg": "*"
+	}
+}

@@ -1,0 +1,45 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier4.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/deadeye"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/choking_gas",
+        "rpg_origins:archers_expansion/spell/alter_ego"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/tundra_hunter"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/enchanted_crystal_arrow",
+        "rpg_origins:archers_expansion/spell/bearward"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/war_archer"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/pin_down",
+        "rpg_origins:archers_expansion/spell/scorched_earth"
+      ]
+    }
+  ],
+  "replace": false
+}

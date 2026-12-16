@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.bards_rpg.bard.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "bards_rpg:item/spell_book/bard"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.bards_rpg.bard.name"
+  },
+  "order": 0,
+  "powers": []
+}

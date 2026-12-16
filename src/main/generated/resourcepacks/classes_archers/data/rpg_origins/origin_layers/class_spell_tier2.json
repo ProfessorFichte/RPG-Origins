@@ -1,0 +1,23 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier2.name"
+  },
+  "order": 10,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers/archer"
+      },
+      "origins": [
+        "rpg_origins:archers/spell/power_shot",
+        "rpg_origins:archers/spell/entangling_roots"
+      ]
+    }
+  ],
+  "replace": false
+}

@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.rogues.shock_powder.description"
+  },
+  "name": {
+    "translate": "spell.rogues.shock_powder.name"
+  },
+  "provide_spell": {
+    "spell_id": "rogues:shock_powder"
+  }
+}

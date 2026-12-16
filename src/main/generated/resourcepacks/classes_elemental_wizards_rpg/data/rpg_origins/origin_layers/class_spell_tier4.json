@@ -1,0 +1,45 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier4.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/aqua"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/aqua_healing_rain",
+        "rpg_origins:elemental_wizards_rpg/spell/aqua_tidal_wave"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/terra"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/terra_earthquake",
+        "rpg_origins:elemental_wizards_rpg/spell/terra_earth_golem"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/wind"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/wind_tornado",
+        "rpg_origins:elemental_wizards_rpg/spell/wind_stormdraft"
+      ]
+    }
+  ],
+  "replace": false
+}

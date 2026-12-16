@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.paladins.priest.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "paladins:item/spell_book/priest"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.paladins.priest.name"
+  },
+  "order": 0,
+  "powers": []
+}

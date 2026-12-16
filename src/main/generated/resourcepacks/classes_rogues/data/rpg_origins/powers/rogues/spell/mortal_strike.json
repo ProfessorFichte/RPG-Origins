@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.rogues.mortal_strike.description"
+  },
+  "name": {
+    "translate": "spell.rogues.mortal_strike.name"
+  },
+  "provide_spell": {
+    "spell_id": "rogues:mortal_strike"
+  }
+}

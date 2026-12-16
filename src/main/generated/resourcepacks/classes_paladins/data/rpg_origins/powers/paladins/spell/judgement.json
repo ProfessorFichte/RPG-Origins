@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.paladins.judgement.description"
+  },
+  "name": {
+    "translate": "spell.paladins.judgement.name"
+  },
+  "provide_spell": {
+    "spell_id": "paladins:judgement"
+  }
+}

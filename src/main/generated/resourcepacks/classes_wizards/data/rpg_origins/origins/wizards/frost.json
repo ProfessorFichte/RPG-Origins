@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.wizards.frost.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "wizards:item/spell_book/frost"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.wizards.frost.name"
+  },
+  "order": 0,
+  "powers": []
+}

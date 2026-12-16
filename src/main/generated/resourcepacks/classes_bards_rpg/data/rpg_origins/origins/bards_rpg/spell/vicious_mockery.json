@@ -1,0 +1,25 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.spell_choice.description",
+    "with": [
+      "2",
+      {
+        "translate": "origin.rpg_origins.bards_rpg.bard.name"
+      }
+    ]
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "bards_rpg:item/spell_scroll/bard"
+    },
+    "id": "spell_engine:spell_scroll"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "spell.bards_rpg.vicious_mockery.name"
+  },
+  "order": 0,
+  "powers": [
+    "rpg_origins:bards_rpg/spell/vicious_mockery"
+  ]
+}

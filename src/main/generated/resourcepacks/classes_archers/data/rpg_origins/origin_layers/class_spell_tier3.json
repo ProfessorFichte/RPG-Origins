@@ -1,0 +1,23 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier3.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers/archer"
+      },
+      "origins": [
+        "rpg_origins:archers/spell/barrage",
+        "rpg_origins:archers/spell/spirit_wolf"
+      ]
+    }
+  ],
+  "replace": false
+}

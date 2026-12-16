@@ -1,0 +1,45 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier3.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/arcane"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/arcane_beam",
+        "rpg_origins:wizards/spell/arcane_barrage"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/fire"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/fire_meteor",
+        "rpg_origins:wizards/spell/fire_storm"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/frost"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/frost_lance",
+        "rpg_origins:wizards/spell/frost_shield"
+      ]
+    }
+  ],
+  "replace": false
+}

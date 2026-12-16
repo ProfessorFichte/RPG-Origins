@@ -1,0 +1,34 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier2.name"
+  },
+  "order": 10,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:rogues/rogue"
+      },
+      "origins": [
+        "rpg_origins:rogues/spell/slice_and_dice",
+        "rpg_origins:rogues/spell/shock_powder"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:rogues/warrior"
+      },
+      "origins": [
+        "rpg_origins:rogues/spell/throw",
+        "rpg_origins:rogues/spell/throw_net"
+      ]
+    }
+  ],
+  "replace": false
+}

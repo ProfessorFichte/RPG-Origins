@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.witcher_rpg.yrden_magic_trap.description"
+  },
+  "name": {
+    "translate": "spell.witcher_rpg.yrden_magic_trap.name"
+  },
+  "provide_spell": {
+    "spell_id": "witcher_rpg:yrden_magic_trap"
+  }
+}

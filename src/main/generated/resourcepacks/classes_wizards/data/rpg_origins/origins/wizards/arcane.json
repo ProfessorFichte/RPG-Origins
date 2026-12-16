@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.wizards.arcane.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "wizards:item/spell_book/arcane"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.wizards.arcane.name"
+  },
+  "order": 0,
+  "powers": []
+}

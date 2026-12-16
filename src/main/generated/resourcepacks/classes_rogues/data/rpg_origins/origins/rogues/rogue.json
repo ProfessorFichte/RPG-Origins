@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.rogues.rogue.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "rogues:item/spell_book/rogue"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.rogues.rogue.name"
+  },
+  "order": 0,
+  "powers": []
+}

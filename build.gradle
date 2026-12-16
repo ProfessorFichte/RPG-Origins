@@ -1,0 +1,181 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id "me.modmuss50.mod-publish-plugin" version "2.1.1"
+}
+
+base {
+	archivesName = "${rootProject.name}-fabric"
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+	archiveVersion = "${project.version}+${project.minecraft_version}"
+}
+
+repositories {
+	mavenCentral()
+	maven { url 'https://maven.kosmx.dev/' }
+	maven { url 'https://maven.shedaniel.me/' }
+	maven {
+		name = 'Ladysnake'
+		url = 'https://maven.ladysnake.org/releases'
+	}
+	maven {
+		name = 'QuiltMC'
+		url = 'https://maven.quiltmc.org/repository/release'
+	}
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+		content { includeGroup 'maven.modrinth' }
+	}
+	mavenLocal {
+		content { includeGroup 'com.origins_se' }
+	}
+}
+
+fabricApi {
+	configureDataGeneration {
+		client = true
+		modId = "rpg_origins"
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	modImplementation "maven.modrinth:spell-engine:${project.spell_engine_version}"
+	modImplementation "maven.modrinth:spell-power:${project.spell_power_version}"
+	modImplementation("maven.modrinth:tiny-config:${project.tiny_config_version}-fabric")
+
+	modImplementation "maven.modrinth:origins:${project.origins_version}"
+	// Maven resolution fails on the "+" in Apoli's version, so the jars are vendored from Origins.
+	modApi files("libs/apoli-2.12.0-pre.2-mc.1.21.1.jar")
+	modApi files("libs/calio-1.14.0-mc.1.21.x.jar")
+	modImplementation "org.ladysnake.cardinal-components-api:cardinal-components-base:${project.cca_version}"
+	modImplementation "org.ladysnake.cardinal-components-api:cardinal-components-entity:${project.cca_version}"
+
+	modImplementation "maven.modrinth:pal:${project.pal_version}"
+	modImplementation "me.shedaniel.cloth:cloth-config-fabric:${project.cloth_config_version}"
+	modImplementation "dev.kosmx.player-anim:player-animation-lib-fabric:${project.player_anim_version}"
+
+	// Vendored libs/ jars are not jar-in-jar'd, so Calio's JSON5 parser has to be declared here.
+	implementation "org.quiltmc.parsers:json:${project.quilt_parsers_version}"
+	implementation "org.quiltmc.parsers:gson:${project.quilt_parsers_version}"
+
+	def originsSe = providers.environmentVariable("CI").isPresent()
+			? "maven.modrinth:${project.origins_se_slug}:${project.origins_se_version}+${project.minecraft_version}-fabric"
+			: "com.origins_se:origins-x-spell-engine:${project.origins_se_version}"
+	modImplementation(originsSe) {
+		transitive = false
+	}
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+def changelog_last_section() {
+	def changelogFile = rootProject.file('CHANGELOG.md')
+	if (!changelogFile.exists()) {
+		return "No changelog available"
+	}
+	def content = changelogFile.text
+	def releases = content.split(/(?m)(?=^## \[)/).findAll { it.startsWith('## [') && !it.startsWith('## [Unreleased]') }
+	if (releases) {
+		return releases.first().replaceAll(/(?m)^\[[^\]]+\]: .*$/, '').trim()
+	}
+	return "No changelog available"
+}
+
+def releaseTypeName = (project.findProperty('release_type') ?: 'beta').toString()
+def releaseVersion = "${project.version}+${project.minecraft_version}-fabric"
+
+tasks.register("publishMod") {
+	dependsOn(build)
+	finalizedBy(tasks.named("publishMods"))
+}
+
+publishMods {
+	file = remapJar.archiveFile
+	changelog = providers.environmentVariable("MOD_CHANGELOG").orElse(providers.provider { changelog_last_section() })
+	type = releaseTypeName == "release" ? me.modmuss50.mpp.ReleaseType.STABLE
+			: releaseTypeName == "alpha" ? me.modmuss50.mpp.ReleaseType.ALPHA
+			: me.modmuss50.mpp.ReleaseType.BETA
+	version = releaseVersion
+	displayName = releaseVersion
+	modLoaders.add("fabric")
+
+	curseforge {
+		projectId = providers.environmentVariable("CURSEFORGE_PROJECT_ID")
+		accessToken = providers.environmentVariable("CURSEFORGE_API_KEY")
+		minecraftVersions.add(project.minecraft_version)
+		client = true
+		server = true
+		changelogType = "markdown"
+		requires("origins-x-spell-engine", "origins", "spell-engine", "fabric-api")
+		optional("wizards", "paladins-and-priests", "rogues-and-warriors", "archers", "archers-expansion", "bard-more-rpg-classes", "berserker-rpg-class", "forcemaster-rpg-class", "witcher-rpg-class", "elemental-wizards-rpg-class")
+	}
+
+	modrinth {
+		environment = me.modmuss50.mpp.platforms.modrinth.ModrinthEnvironment.CLIENT_AND_SERVER
+		projectId = providers.environmentVariable("MODRINTH_PROJECT_ID").orElse(providers.environmentVariable("MODRINTH_PROJECT_RAW_ID"))
+		accessToken = providers.environmentVariable("MODRINTH_API_KEY")
+		minecraftVersions.add(project.minecraft_version)
+		requires { slug = "origins-x-spell-engine" }
+		requires { slug = "origins" }
+		requires { slug = "spell-engine" }
+		requires { slug = "fabric-api" }
+		optional { slug = "wizards" }
+		optional { slug = "paladins-and-priests" }
+		optional { slug = "rogues-and-warriors" }
+		optional { slug = "archers" }
+		optional { slug = "archers-expansion" }
+		optional { slug = "bard-more-rpg-classes" }
+		optional { slug = "berserker-rpg-class" }
+		optional { slug = "forcemaster-rpg-class" }
+		optional { slug = "witcher-rpg-class" }
+		optional { slug = "elemental-wizards-rpg" }
+	}
+
+	github {
+		repository = providers.environmentVariable("GH_OWNER")
+				.zip(providers.environmentVariable("GH_REPO")) { owner, repo -> "$owner/$repo" }
+		accessToken = providers.environmentVariable("GH_API_KEY")
+		tagName = releaseVersion
+		commitish = providers.environmentVariable("GITHUB_SHA")
+	}
+}
+
+// Must sit after the publishMods block.
+tasks.named("publishGithub") {
+	mustRunAfter(tasks.named("publishCurseforge"), tasks.named("publishModrinth"))
+}

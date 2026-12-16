@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.berserker_rpg.bloody_strike.description"
+  },
+  "name": {
+    "translate": "spell.berserker_rpg.bloody_strike.name"
+  },
+  "provide_spell": {
+    "spell_id": "berserker_rpg:bloody_strike"
+  }
+}

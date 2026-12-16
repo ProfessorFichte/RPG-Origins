@@ -1,0 +1,23 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier3.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:bards_rpg/bard"
+      },
+      "origins": [
+        "rpg_origins:bards_rpg/spell/wardens_paean",
+        "rpg_origins:bards_rpg/spell/encore"
+      ]
+    }
+  ],
+  "replace": false
+}

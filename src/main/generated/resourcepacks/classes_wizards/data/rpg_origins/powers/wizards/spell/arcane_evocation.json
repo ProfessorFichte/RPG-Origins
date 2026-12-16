@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.wizards.arcane_evocation.description"
+  },
+  "name": {
+    "translate": "spell.wizards.arcane_evocation.name"
+  },
+  "provide_spell": {
+    "spell_id": "wizards:arcane_evocation"
+  }
+}

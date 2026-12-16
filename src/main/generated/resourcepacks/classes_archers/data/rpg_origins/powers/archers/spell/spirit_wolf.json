@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.archers.spirit_wolf.description"
+  },
+  "name": {
+    "translate": "spell.archers.spirit_wolf.name"
+  },
+  "provide_spell": {
+    "spell_id": "archers:spirit_wolf"
+  }
+}

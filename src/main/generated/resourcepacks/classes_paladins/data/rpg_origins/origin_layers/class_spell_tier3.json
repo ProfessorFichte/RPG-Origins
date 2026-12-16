@@ -1,0 +1,34 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier3.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:paladins/paladin"
+      },
+      "origins": [
+        "rpg_origins:paladins/spell/divine_protection",
+        "rpg_origins:paladins/spell/judgement"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:paladins/priest"
+      },
+      "origins": [
+        "rpg_origins:paladins/spell/circle_of_healing",
+        "rpg_origins:paladins/spell/penance"
+      ]
+    }
+  ],
+  "replace": false
+}

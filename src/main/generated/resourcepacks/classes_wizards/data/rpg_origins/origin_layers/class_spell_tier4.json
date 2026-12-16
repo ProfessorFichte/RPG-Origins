@@ -1,0 +1,45 @@
+{
+  "gui_title": {
+    "choose_origin": "Choose a spell."
+  },
+  "name": {
+    "translate": "layer.rpg_origins.class_spell_tier4.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/arcane"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/arcane_blink",
+        "rpg_origins:wizards/spell/arcane_evocation"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/fire"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/fire_wall",
+        "rpg_origins:wizards/spell/fire_hydra"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/frost"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/frost_blizzard",
+        "rpg_origins:wizards/spell/frost_elemental"
+      ]
+    }
+  ],
+  "replace": false
+}

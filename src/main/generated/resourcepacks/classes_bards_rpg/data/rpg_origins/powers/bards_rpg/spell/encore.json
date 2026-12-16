@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.bards_rpg.encore.description"
+  },
+  "name": {
+    "translate": "spell.bards_rpg.encore.name"
+  },
+  "provide_spell": {
+    "spell_id": "bards_rpg:encore"
+  }
+}

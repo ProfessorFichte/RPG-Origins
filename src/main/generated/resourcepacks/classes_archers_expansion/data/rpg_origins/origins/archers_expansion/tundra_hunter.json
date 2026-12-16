@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.archers_expansion.tundra_hunter.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "archers_expansion:item/spell_book/tundra_hunter"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.archers_expansion.tundra_hunter.name"
+  },
+  "order": 0,
+  "powers": []
+}

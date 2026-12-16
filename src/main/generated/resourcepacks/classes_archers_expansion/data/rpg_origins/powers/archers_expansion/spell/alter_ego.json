@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.archers_expansion.alter_ego.description"
+  },
+  "name": {
+    "translate": "spell.archers_expansion.alter_ego.name"
+  },
+  "provide_spell": {
+    "spell_id": "archers_expansion:alter_ego"
+  }
+}

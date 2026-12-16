@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.elemental_wizards_rpg.aqua_bubble_beam.description"
+  },
+  "name": {
+    "translate": "spell.elemental_wizards_rpg.aqua_bubble_beam.name"
+  },
+  "provide_spell": {
+    "spell_id": "elemental_wizards_rpg:aqua_bubble_beam"
+  }
+}

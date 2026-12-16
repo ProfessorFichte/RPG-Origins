@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.rogues.shadow_step.description"
+  },
+  "name": {
+    "translate": "spell.rogues.shadow_step.name"
+  },
+  "provide_spell": {
+    "spell_id": "rogues:shadow_step"
+  }
+}

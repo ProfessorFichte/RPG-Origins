@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.witcher_rpg.signs.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "witcher_rpg:item/spell_book/signs"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.witcher_rpg.signs.name"
+  },
+  "order": 0,
+  "powers": []
+}

@@ -1,0 +1,12 @@
+{
+  "type": "origins_se:spell_access",
+  "description": {
+    "translate": "spell.bards_rpg.vicious_mockery.description"
+  },
+  "name": {
+    "translate": "spell.bards_rpg.vicious_mockery.name"
+  },
+  "provide_spell": {
+    "spell_id": "bards_rpg:vicious_mockery"
+  }
+}

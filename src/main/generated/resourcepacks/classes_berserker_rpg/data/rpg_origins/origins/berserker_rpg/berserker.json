@@ -1,0 +1,17 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.berserker_rpg.berserker.description"
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "berserker_rpg:item/spell_book/berserker"
+    },
+    "id": "spell_engine:spell_book"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "origin.rpg_origins.berserker_rpg.berserker.name"
+  },
+  "order": 0,
+  "powers": []
+}

@@ -1,0 +1,25 @@
+{
+  "description": {
+    "translate": "origin.rpg_origins.spell_choice.description",
+    "with": [
+      "4",
+      {
+        "translate": "origin.rpg_origins.wizards.fire.name"
+      }
+    ]
+  },
+  "icon": {
+    "components": {
+      "spell_engine:item_model": "wizards:item/spell_scroll/fire"
+    },
+    "id": "spell_engine:spell_scroll"
+  },
+  "impact": 0,
+  "name": {
+    "translate": "spell.wizards.fire_wall.name"
+  },
+  "order": 0,
+  "powers": [
+    "rpg_origins:wizards/spell/fire_wall"
+  ]
+}
