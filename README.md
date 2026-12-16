@@ -1,6 +1,6 @@
 <div align="center" style="text-align:center">
-<!-- IMAGE: .media/images/rpg_origins_banner.png | RPG Series Class Origins -->
-<h1>Choose your RPG class as an Origin!</h1>
+<img src="https://github.com/ProfessorFichte/RPG-Origins/blob/1.21.1/.media/images/rpg_class_origin_banner.png?raw=true" alt="RPG Series Class Origins">
+<h1>Choose your RPG Series class as an Origin!</h1>
 <a href="https://www.curseforge.com/minecraft/mc-mods/rpg-origins"><img src="https://img.shields.io/badge/curseforge-black?style=for-the-badge&amp;logo=curseforge&amp;labelColor=black&amp;color=grey" alt="CurseForge"></a> <a href="https://modrinth.com/mod/rpg-origins"><img src="https://img.shields.io/badge/modrinth-black?style=for-the-badge&amp;logo=modrinth&amp;labelColor=black&amp;color=grey" alt="Modrinth"></a> <a href="https://discord.com/invite/AShKd5XrTu"><img src="https://img.shields.io/discord/1209063880790376468?style=for-the-badge&amp;logo=discord&amp;label=discord&amp;labelColor=black&amp;color=grey" alt="Discord"></a> <a href="https://ko-fi.com/fichteee"><img src="https://img.shields.io/badge/donations-black?style=for-the-badge&amp;logo=kofi&amp;labelColor=black&amp;color=grey" alt="Ko-fi"></a> <a href="https://github.com/ProfessorFichte/RPG-Origins"><img src="https://img.shields.io/badge/github-black?style=for-the-badge&amp;logo=github&amp;labelColor=black&amp;color=grey" alt="GitHub"></a>
 </div>
 
@@ -8,20 +8,19 @@
 
 ## 📂 Installation
 
-Minecraft 1.21.1, Fabric Loader 0.20.1+.
-
 ### Required Mods
 
 <table>
 <thead><tr><th>Mod</th><th>Download</th></tr></thead>
 <tbody>
-<tr><td><b>Origins x Spell Engine</b> (1.0.0+)</td><td><a href="https://www.curseforge.com/minecraft/mc-mods/origins-x-spell-engine"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/origins-x-spell-engine"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
-<tr><td><b>Origins</b> (1.13.0-pre.2+)</td><td><a href="https://www.curseforge.com/minecraft/mc-mods/origins"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/origins"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
-<tr><td><b>Spell Engine</b> (1.10.x)</td><td><a href="https://www.curseforge.com/minecraft/mc-mods/spell-engine"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/spell-engine"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
+<tr><td><b>Origins x Spell Engine</b></td><td><a href="https://www.curseforge.com/minecraft/mc-mods/origins-x-spell-engine"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/origins-x-spell-engine"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
+<tr><td><b>Origins</b></td><td><a href="https://www.curseforge.com/minecraft/mc-mods/origins"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/origins"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
+<tr><td><b>Spell Engine</b> </td><td><a href="https://www.curseforge.com/minecraft/mc-mods/spell-engine"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/spell-engine"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
 <tr><td><b>Fabric API</b></td><td><a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api"><img src="https://img.shields.io/badge/-CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/-Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a></td></tr>
 </tbody></table>
 
-### Highly Recommended / Compatibility Mods
+### Compatibility Mods
+**You need to install the mods below in the list, to unlock the different Class Origins.**
 
 <details>
 <summary><b>Show class mods &amp; compatible mods</b></summary>
@@ -51,13 +50,11 @@ RPG Series Class Origins adds Origins classes for the RPG Series mods. Each clas
 
 ### Class Layer
 
-RPG Series Class Origins adds a **Class** origin layer next to the normal origin. Pick your class there. Each class has a spell choice at tier 2, 3 and 4, with two spells to pick from per tier.
-
-* The class description lists its strengths and weaknesses
-* The spell choice shows a scroll icon and the spell values
+RPG Series Class Origins adds a **Class** origin layer next to the normal origin. 
+Pick your class there. Each class has a spell choice at tier 2, 3 and 4, with two spells to pick from per tier.
 
 <div align="center" style="text-align:center">
-<!-- IMAGE: .media/images/rpg_origins_class_layer.png | Class layer with spell choice -->
+<img src="https://github.com/ProfessorFichte/RPG-Origins/blob/1.21.1/.media/images/rpg_series_origin_classes.png?raw=true" alt="RPG Series Class Origins">
 </div>
 
 ### Classes
@@ -87,8 +84,7 @@ Spell book creation at the Spell Binding Table is disabled for these classes, si
 <table>
 <thead><tr><th>Who</th><th>Contribution</th></tr></thead>
 <tbody>
-<tr><td>apace</td><td>Created Origins and Apoli</td></tr>
-<tr><td>Daedelus</td><td>Created Spell Engine and the RPG Series</td></tr>
+<tr><td>Daedelus</td><td>Created the amazing RPG Series Classes!</td></tr>
 </tbody></table>
 
 </details>
