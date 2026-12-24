@@ -1,0 +1,12 @@
+{
+  "description": "origin.rpg_origins.archers_expansion.war_archer.description",
+  "icon": {
+    "item": "archers_expansion:war_archer_spell_book"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.archers_expansion.war_archer.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:archers_expansion/war_archer"
+  ]
+}

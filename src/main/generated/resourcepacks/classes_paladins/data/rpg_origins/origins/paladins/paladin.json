@@ -1,0 +1,12 @@
+{
+  "description": "origin.rpg_origins.paladins.paladin.description",
+  "icon": {
+    "item": "paladins:paladin_spell_book"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.paladins.paladin.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:paladins/paladin"
+  ]
+}

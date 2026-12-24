@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_pool_access",
+  "description": "power.rpg_origins.berserker_rpg.berserker.description",
+  "name": "power.rpg_origins.berserker_rpg.berserker.name",
+  "provide_spell_pool": {
+    "spell_pool": "berserker_rpg:berserker"
+  }
+}

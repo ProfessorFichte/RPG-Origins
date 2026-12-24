@@ -1,0 +1,72 @@
+{
+	"schemaVersion": 1,
+	"id": "rpg_origins",
+	"version": "${version}",
+	"name": "RPG Series Class Origins",
+	"description": "Origins classes for the RPG Series and RPG Series Plus mods, granting spells without spell books!",
+	"authors": [
+		"Fichte"
+	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/rpg-series-class-origins",
+		"sources": "https://github.com/ProfessorFichte/RPG-Origins",
+		"issues": "https://github.com/ProfessorFichte/RPG-Origins/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/rpg_origins/icon.gif",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.rpg_origins.RPGOrigins"
+		],
+		"fabric-datagen": [
+			"com.rpg_origins.datagen.RPGOriginsDataGenerator"
+		]
+	},
+	"mixins": [
+		"rpg_origins.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"origins_se": ">=1.0.0",
+		"origins": ">=1.10.2",
+		"spell_engine": ">=0.15.12 <0.16",
+		"spell_power": "<1.0.0"
+	},
+	"suggests": {
+		"wizards": "<3.0.0",
+		"paladins": "<3.0.0",
+		"rogues": "<3.0.0",
+		"archers": "<3.0.0",
+		"archers_expansion": "<3.0.0",
+		"bards_rpg": "<3.0.0",
+		"berserker-rpg": "<3.0.0",
+		"elemental_wizards_rpg": "<3.0.0",
+		"forcemaster_rpg": "<3.0.0",
+		"witcher_rpg": "<3.0.0"
+	},
+	"breaks": {
+		"wizards": ">=3.0.0",
+		"paladins": ">=3.0.0",
+		"rogues": ">=3.0.0",
+		"archers": ">=3.0.0",
+		"archers_expansion": ">=3.0.0",
+		"bards_rpg": ">=3.0.0",
+		"berserker_rpg": "*",
+		"elemental_wizards_rpg": ">=3.0.0",
+		"forcemaster_rpg": ">=3.0.0",
+		"witcher_rpg": ">=3.0.0"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.discord": "https://discord.gg/AShKd5XrTu",
+				"modmenu.kofi": "https://ko-fi.com/fichteee",
+				"modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/rpg-series-class-origins"
+			}
+		}
+	}
+}

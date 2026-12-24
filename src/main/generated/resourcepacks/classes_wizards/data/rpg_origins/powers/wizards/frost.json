@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_pool_access",
+  "description": "power.rpg_origins.wizards.frost.description",
+  "name": "power.rpg_origins.wizards.frost.name",
+  "provide_spell_pool": {
+    "spell_pool": "wizards:frost"
+  }
+}

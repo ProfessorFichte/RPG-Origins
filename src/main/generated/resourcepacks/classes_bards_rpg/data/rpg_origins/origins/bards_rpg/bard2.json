@@ -1,0 +1,12 @@
+{
+  "description": "origin.rpg_origins.bards_rpg.bard2.description",
+  "icon": {
+    "item": "bards_rpg:bard2_spell_book"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.bards_rpg.bard2.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:bards_rpg/bard2"
+  ]
+}

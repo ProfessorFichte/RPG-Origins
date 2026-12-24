@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.rpg_origins.mixin",
+	"plugin": "com.rpg_origins.mixin.RPGOriginsMixinPlugin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"TrinketInventoryMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
