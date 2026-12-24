@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.archers.power_shot.description",
+  "name": "spell.archers.power_shot.name",
+  "provide_spell": {
+    "spell_id": "archers:power_shot"
+  }
+}

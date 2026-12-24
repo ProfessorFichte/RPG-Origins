@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.forcemaster_rpg.spell.sonic_hand.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_scroll/forcemaster\"},\"origins_se:spell_icon\":\"forcemaster_rpg:sonic_hand\"}"
+  },
+  "impact": 0,
+  "name": "spell.forcemaster_rpg.sonic_hand.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:forcemaster_rpg/spell/sonic_hand"
+  ]
+}

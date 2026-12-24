@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.elemental_wizards_rpg.spell.aqua_waterball.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_scroll/aqua\"},\"origins_se:spell_icon\":\"elemental_wizards_rpg:aqua_waterball\"}"
+  },
+  "impact": 0,
+  "name": "spell.elemental_wizards_rpg.aqua_waterball.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:elemental_wizards_rpg/spell/aqua_waterball"
+  ]
+}

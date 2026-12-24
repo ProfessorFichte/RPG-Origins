@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.archers_expansion.spell.explosive_barrel.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"archers_expansion:item/spell_scroll/war_archer\"},\"origins_se:spell_icon\":\"archers_expansion:explosive_barrel\"}"
+  },
+  "impact": 0,
+  "name": "spell.archers_expansion.explosive_barrel.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:archers_expansion/spell/explosive_barrel"
+  ]
+}

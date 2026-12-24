@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.archers_expansion.dual_shot.description",
+  "name": "spell.archers_expansion.dual_shot.name",
+  "provide_spell": {
+    "spell_id": "archers_expansion:dual_shot"
+  }
+}

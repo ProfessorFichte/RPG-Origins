@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.wizards.frost_nova.description",
+  "name": "spell.wizards.frost_nova.name",
+  "provide_spell": {
+    "spell_id": "wizards:frost_nova"
+  }
+}

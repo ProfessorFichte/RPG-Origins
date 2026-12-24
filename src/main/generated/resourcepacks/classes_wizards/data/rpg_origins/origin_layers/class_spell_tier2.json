@@ -1,0 +1,43 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier2.view_origin.name"
+  },
+  "order": 10,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/arcane"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/arcane_missile",
+        "rpg_origins:wizards/spell/arcane_explosion"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/fire"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/fire_breath",
+        "rpg_origins:wizards/spell/fire_slash"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:wizards/frost"
+      },
+      "origins": [
+        "rpg_origins:wizards/spell/frost_nova",
+        "rpg_origins:wizards/spell/frost_spikes"
+      ]
+    }
+  ],
+  "replace": false
+}

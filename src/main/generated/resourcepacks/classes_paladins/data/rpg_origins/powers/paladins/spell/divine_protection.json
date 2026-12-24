@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.paladins.divine_protection.description",
+  "name": "spell.paladins.divine_protection.name",
+  "provide_spell": {
+    "spell_id": "paladins:divine_protection"
+  }
+}

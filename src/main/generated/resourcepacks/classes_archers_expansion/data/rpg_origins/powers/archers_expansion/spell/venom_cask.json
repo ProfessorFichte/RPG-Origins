@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.archers_expansion.venom_cask.description",
+  "name": "spell.archers_expansion.venom_cask.name",
+  "provide_spell": {
+    "spell_id": "archers_expansion:venom_cask"
+  }
+}

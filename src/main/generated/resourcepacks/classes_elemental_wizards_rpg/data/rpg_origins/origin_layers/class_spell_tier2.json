@@ -1,0 +1,43 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier2.view_origin.name"
+  },
+  "order": 10,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/aqua"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/aqua_bubble_beam",
+        "rpg_origins:elemental_wizards_rpg/spell/aqua_waterball"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/terra"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/terra_stone_flesh",
+        "rpg_origins:elemental_wizards_rpg/spell/terra_impale"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:elemental_wizards_rpg/wind"
+      },
+      "origins": [
+        "rpg_origins:elemental_wizards_rpg/spell/wind_aeroblast",
+        "rpg_origins:elemental_wizards_rpg/spell/wind_twister"
+      ]
+    }
+  ],
+  "replace": false
+}

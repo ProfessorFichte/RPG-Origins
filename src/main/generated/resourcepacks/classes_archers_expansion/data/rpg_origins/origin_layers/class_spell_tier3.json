@@ -1,0 +1,43 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier3.view_origin.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/deadeye"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/disabling_shot",
+        "rpg_origins:archers_expansion/spell/venom_cask"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/tundra_hunter"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/arctic_volley",
+        "rpg_origins:archers_expansion/spell/frozen_fusillade"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:archers_expansion/war_archer"
+      },
+      "origins": [
+        "rpg_origins:archers_expansion/spell/point_blank_shot",
+        "rpg_origins:archers_expansion/spell/explosive_barrel"
+      ]
+    }
+  ],
+  "replace": false
+}

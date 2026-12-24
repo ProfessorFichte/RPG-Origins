@@ -1,0 +1,12 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class.choose",
+    "view_origin": "layer.rpg_origins.class.view_origin.name"
+  },
+  "order": 5,
+  "origins": [
+    "rpg_origins:witcher_rpg/signs",
+    "rpg_origins:witcher_rpg/fencing"
+  ],
+  "replace": false
+}

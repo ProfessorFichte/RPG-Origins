@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.wizards.spell.frost_spikes.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"wizards:item/spell_scroll/frost\"},\"origins_se:spell_icon\":\"wizards:frost_spikes\"}"
+  },
+  "impact": 0,
+  "name": "spell.wizards.frost_spikes.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:wizards/spell/frost_spikes"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "description": "origin.rpg_origins.forcemaster_rpg.forcemaster.description",
+  "icon": {
+    "item": "spell_engine:spell_book",
+    "tag": "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_book/forcemaster\"}}"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.forcemaster_rpg.forcemaster.name",
+  "order": 0,
+  "powers": []
+}

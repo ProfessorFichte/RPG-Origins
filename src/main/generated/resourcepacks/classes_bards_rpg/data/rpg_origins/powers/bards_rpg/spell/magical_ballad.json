@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.bards_rpg.magical_ballad.description",
+  "name": "spell.bards_rpg.magical_ballad.name",
+  "provide_spell": {
+    "spell_id": "bards_rpg:magical_ballad"
+  }
+}

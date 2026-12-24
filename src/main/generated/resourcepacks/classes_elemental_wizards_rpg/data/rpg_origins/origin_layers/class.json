@@ -1,0 +1,13 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class.choose",
+    "view_origin": "layer.rpg_origins.class.view_origin.name"
+  },
+  "order": 5,
+  "origins": [
+    "rpg_origins:elemental_wizards_rpg/aqua",
+    "rpg_origins:elemental_wizards_rpg/terra",
+    "rpg_origins:elemental_wizards_rpg/wind"
+  ],
+  "replace": false
+}

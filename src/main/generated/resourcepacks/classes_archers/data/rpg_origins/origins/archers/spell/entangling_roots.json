@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.archers.spell.entangling_roots.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"archers:item/spell_scroll/archer\"},\"origins_se:spell_icon\":\"archers:entangling_roots\"}"
+  },
+  "impact": 0,
+  "name": "spell.archers.entangling_roots.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:archers/spell/entangling_roots"
+  ]
+}

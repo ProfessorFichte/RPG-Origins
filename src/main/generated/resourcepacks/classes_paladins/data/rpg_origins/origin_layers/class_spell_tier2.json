@@ -1,0 +1,32 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier2.view_origin.name"
+  },
+  "order": 10,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:paladins/paladin"
+      },
+      "origins": [
+        "rpg_origins:paladins/spell/flash_heal",
+        "rpg_origins:paladins/spell/blessed_strikes"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:paladins/priest"
+      },
+      "origins": [
+        "rpg_origins:paladins/spell/holy_beam",
+        "rpg_origins:paladins/spell/levitate"
+      ]
+    }
+  ],
+  "replace": false
+}

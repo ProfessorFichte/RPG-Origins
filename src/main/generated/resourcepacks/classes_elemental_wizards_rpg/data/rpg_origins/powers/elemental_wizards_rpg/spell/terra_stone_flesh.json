@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.elemental_wizards_rpg.terra_stone_flesh.description",
+  "name": "spell.elemental_wizards_rpg.terra_stone_flesh.name",
+  "provide_spell": {
+    "spell_id": "elemental_wizards_rpg:terra_stone_flesh"
+  }
+}

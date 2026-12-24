@@ -1,0 +1,21 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier4.view_origin.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:forcemaster_rpg/forcemaster"
+      },
+      "origins": [
+        "rpg_origins:forcemaster_rpg/spell/asal",
+        "rpg_origins:forcemaster_rpg/spell/sonic_hand"
+      ]
+    }
+  ],
+  "replace": false
+}

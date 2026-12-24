@@ -1,0 +1,11 @@
+{
+  "description": "origin.rpg_origins.wizards.fire.description",
+  "icon": {
+    "item": "spell_engine:spell_book",
+    "tag": "{spell_engine:{item_model:\"wizards:item/spell_book/fire\"}}"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.wizards.fire.name",
+  "order": 0,
+  "powers": []
+}

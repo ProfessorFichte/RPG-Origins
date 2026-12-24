@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.paladins.battle_banner.description",
+  "name": "spell.paladins.battle_banner.name",
+  "provide_spell": {
+    "spell_id": "paladins:battle_banner"
+  }
+}

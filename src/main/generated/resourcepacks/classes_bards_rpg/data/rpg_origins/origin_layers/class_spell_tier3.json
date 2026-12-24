@@ -1,0 +1,21 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier3.view_origin.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:bards_rpg/bard"
+      },
+      "origins": [
+        "rpg_origins:bards_rpg/spell/wardens_paean",
+        "rpg_origins:bards_rpg/spell/encore"
+      ]
+    }
+  ],
+  "replace": false
+}

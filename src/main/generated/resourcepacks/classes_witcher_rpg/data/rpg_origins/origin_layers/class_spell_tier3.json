@@ -1,0 +1,32 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier3.view_origin.name"
+  },
+  "order": 20,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:witcher_rpg/signs"
+      },
+      "origins": [
+        "rpg_origins:witcher_rpg/spell/igni_firestream",
+        "rpg_origins:witcher_rpg/spell/aard_sweep"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:witcher_rpg/fencing"
+      },
+      "origins": [
+        "rpg_origins:witcher_rpg/spell/witcher_senses",
+        "rpg_origins:witcher_rpg/spell/battle_trance"
+      ]
+    }
+  ],
+  "replace": false
+}

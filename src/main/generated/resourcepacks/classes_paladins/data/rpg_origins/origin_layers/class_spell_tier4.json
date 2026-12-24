@@ -1,0 +1,32 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier4.view_origin.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:paladins/paladin"
+      },
+      "origins": [
+        "rpg_origins:paladins/spell/battle_banner",
+        "rpg_origins:paladins/spell/immolation"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:paladins/priest"
+      },
+      "origins": [
+        "rpg_origins:paladins/spell/barrier",
+        "rpg_origins:paladins/spell/lightwell"
+      ]
+    }
+  ],
+  "replace": false
+}

@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.forcemaster_rpg.spell.baraqijal_esna.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"forcemaster_rpg:item/spell_scroll/forcemaster\"},\"origins_se:spell_icon\":\"forcemaster_rpg:baraqijal_esna\"}"
+  },
+  "impact": 0,
+  "name": "spell.forcemaster_rpg.baraqijal_esna.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:forcemaster_rpg/spell/baraqijal_esna"
+  ]
+}

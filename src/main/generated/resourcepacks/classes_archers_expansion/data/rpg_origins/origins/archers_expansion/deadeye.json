@@ -1,0 +1,11 @@
+{
+  "description": "origin.rpg_origins.archers_expansion.deadeye.description",
+  "icon": {
+    "item": "spell_engine:spell_book",
+    "tag": "{spell_engine:{item_model:\"archers_expansion:item/spell_book/deadeye\"}}"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.archers_expansion.deadeye.name",
+  "order": 0,
+  "powers": []
+}

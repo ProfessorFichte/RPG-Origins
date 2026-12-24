@@ -1,0 +1,11 @@
+{
+  "description": "origin.rpg_origins.archers.archer.description",
+  "icon": {
+    "item": "spell_engine:spell_book",
+    "tag": "{spell_engine:{item_model:\"archers:item/spell_book/archer\"}}"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.archers.archer.name",
+  "order": 0,
+  "powers": []
+}

@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.wizards.fire_slash.description",
+  "name": "spell.wizards.fire_slash.name",
+  "provide_spell": {
+    "spell_id": "wizards:fire_slash"
+  }
+}

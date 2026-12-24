@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.witcher_rpg.spell.aard_sweep.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"witcher_rpg:item/spell_scroll/signs\"},\"origins_se:spell_icon\":\"witcher_rpg:aard_sweep\"}"
+  },
+  "impact": 0,
+  "name": "spell.witcher_rpg.aard_sweep.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:witcher_rpg/spell/aard_sweep"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.forcemaster_rpg.asal.description",
+  "name": "spell.forcemaster_rpg.asal.name",
+  "provide_spell": {
+    "spell_id": "forcemaster_rpg:asal"
+  }
+}

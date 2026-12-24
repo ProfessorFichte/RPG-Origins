@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.witcher_rpg.witcher_senses.description",
+  "name": "spell.witcher_rpg.witcher_senses.name",
+  "provide_spell": {
+    "spell_id": "witcher_rpg:witcher_senses"
+  }
+}

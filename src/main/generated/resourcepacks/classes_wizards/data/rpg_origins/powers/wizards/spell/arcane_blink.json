@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.wizards.arcane_blink.description",
+  "name": "spell.wizards.arcane_blink.name",
+  "provide_spell": {
+    "spell_id": "wizards:arcane_blink"
+  }
+}

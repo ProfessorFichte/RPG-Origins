@@ -1,0 +1,32 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier4.view_origin.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:rogues/rogue"
+      },
+      "origins": [
+        "rpg_origins:rogues/spell/vanish",
+        "rpg_origins:rogues/spell/mutilate"
+      ]
+    },
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:rogues/warrior"
+      },
+      "origins": [
+        "rpg_origins:rogues/spell/last_stand",
+        "rpg_origins:rogues/spell/mortal_strike"
+      ]
+    }
+  ],
+  "replace": false
+}

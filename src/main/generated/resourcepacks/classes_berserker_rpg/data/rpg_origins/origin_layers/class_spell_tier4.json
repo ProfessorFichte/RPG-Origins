@@ -1,0 +1,21 @@
+{
+  "gui_title": {
+    "choose_origin": "layer.rpg_origins.class_spell_tier.choose",
+    "view_origin": "layer.rpg_origins.class_spell_tier4.view_origin.name"
+  },
+  "order": 30,
+  "origins": [
+    {
+      "condition": {
+        "type": "origins:origin",
+        "layer": "rpg_origins:class",
+        "origin": "rpg_origins:berserker_rpg/berserker"
+      },
+      "origins": [
+        "rpg_origins:berserker_rpg/spell/blood_reckoning",
+        "rpg_origins:berserker_rpg/spell/northerners_guillotine"
+      ]
+    }
+  ],
+  "replace": false
+}

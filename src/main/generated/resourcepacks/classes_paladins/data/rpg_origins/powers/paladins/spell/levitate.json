@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.paladins.levitate.description",
+  "name": "spell.paladins.levitate.name",
+  "provide_spell": {
+    "spell_id": "paladins:levitate"
+  }
+}

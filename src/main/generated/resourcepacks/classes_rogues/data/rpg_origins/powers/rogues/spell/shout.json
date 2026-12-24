@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.rogues.shout.description",
+  "name": "spell.rogues.shout.name",
+  "provide_spell": {
+    "spell_id": "rogues:shout"
+  }
+}

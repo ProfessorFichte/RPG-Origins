@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.wizards.frost_spikes.description",
+  "name": "spell.wizards.frost_spikes.name",
+  "provide_spell": {
+    "spell_id": "wizards:frost_spikes"
+  }
+}

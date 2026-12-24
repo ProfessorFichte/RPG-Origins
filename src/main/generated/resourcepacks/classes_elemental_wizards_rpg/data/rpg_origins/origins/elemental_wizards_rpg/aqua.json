@@ -1,0 +1,11 @@
+{
+  "description": "origin.rpg_origins.elemental_wizards_rpg.aqua.description",
+  "icon": {
+    "item": "spell_engine:spell_book",
+    "tag": "{spell_engine:{item_model:\"elemental_wizards_rpg:item/spell_book/aqua\"}}"
+  },
+  "impact": 0,
+  "name": "origin.rpg_origins.elemental_wizards_rpg.aqua.name",
+  "order": 0,
+  "powers": []
+}

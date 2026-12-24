@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.forcemaster_rpg.nen_sphere.description",
+  "name": "spell.forcemaster_rpg.nen_sphere.name",
+  "provide_spell": {
+    "spell_id": "forcemaster_rpg:nen_sphere"
+  }
+}

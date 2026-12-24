@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.paladins.flash_heal.description",
+  "name": "spell.paladins.flash_heal.name",
+  "provide_spell": {
+    "spell_id": "paladins:flash_heal"
+  }
+}

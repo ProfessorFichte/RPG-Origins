@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.paladins.penance.description",
+  "name": "spell.paladins.penance.name",
+  "provide_spell": {
+    "spell_id": "paladins:penance"
+  }
+}

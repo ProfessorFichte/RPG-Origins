@@ -1,0 +1,13 @@
+{
+  "description": "origin.rpg_origins.rogues.spell.last_stand.description",
+  "icon": {
+    "item": "spell_engine:spell_scroll",
+    "tag": "{spell_engine:{item_model:\"rogues:item/spell_scroll/warrior\"},\"origins_se:spell_icon\":\"rogues:last_stand\"}"
+  },
+  "impact": 0,
+  "name": "spell.rogues.last_stand.name",
+  "order": 0,
+  "powers": [
+    "rpg_origins:rogues/spell/last_stand"
+  ]
+}

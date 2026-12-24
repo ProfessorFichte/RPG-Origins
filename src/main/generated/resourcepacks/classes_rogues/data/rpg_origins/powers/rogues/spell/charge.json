@@ -1,0 +1,8 @@
+{
+  "type": "origins_se:spell_access",
+  "description": "spell.rogues.charge.description",
+  "name": "spell.rogues.charge.name",
+  "provide_spell": {
+    "spell_id": "rogues:charge"
+  }
+}
