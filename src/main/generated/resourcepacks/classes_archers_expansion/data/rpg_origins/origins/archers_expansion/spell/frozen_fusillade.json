@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "archers_expansion:frozen_fusillade"
+      },
       "spell_engine:item_model": "archers_expansion:item/spell_scroll/tundra_hunter"
     },
     "id": "spell_engine:spell_scroll"

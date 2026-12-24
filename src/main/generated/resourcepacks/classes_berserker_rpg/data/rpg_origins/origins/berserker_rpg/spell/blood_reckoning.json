@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "berserker_rpg:blood_reckoning"
+      },
       "spell_engine:item_model": "berserker_rpg:item/spell_scroll/berserker"
     },
     "id": "spell_engine:spell_scroll"

@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "paladins:circle_of_healing"
+      },
       "spell_engine:item_model": "paladins:item/spell_scroll/priest"
     },
     "id": "spell_engine:spell_scroll"

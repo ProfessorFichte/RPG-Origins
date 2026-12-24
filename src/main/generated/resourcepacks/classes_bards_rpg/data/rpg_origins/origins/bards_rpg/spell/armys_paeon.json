@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "bards_rpg:armys_paeon"
+      },
       "spell_engine:item_model": "bards_rpg:item/spell_scroll/bard"
     },
     "id": "spell_engine:spell_scroll"

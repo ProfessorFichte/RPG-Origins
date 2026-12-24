@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "archers_expansion:fast_shot"
+      },
       "spell_engine:item_model": "archers_expansion:item/spell_scroll/deadeye"
     },
     "id": "spell_engine:spell_scroll"

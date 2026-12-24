@@ -7,6 +7,11 @@
 	"authors": [
 		"Fichte"
 	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/rpg-series-class-origins",
+		"sources": "https://github.com/ProfessorFichte/RPG-Origins",
+		"issues": "https://github.com/ProfessorFichte/RPG-Origins/issues"
+	},
 	"license": "MIT",
 	"icon": "assets/rpg_origins/icon.gif",
 	"environment": "*",
@@ -23,7 +28,7 @@
 		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*",
-		"origins_se": ">=1.0.0",
+		"origins_se": ">=1.0.1",
 		"origins": ">=1.13.0-pre.2",
 		"spell_engine": ">=1.10.9 <1.11"
 	},
@@ -38,5 +43,14 @@
 		"elemental_wizards_rpg": "*",
 		"forcemaster_rpg": "*",
 		"witcher_rpg": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.discord": "https://discord.gg/AShKd5XrTu",
+				"modmenu.kofi": "https://ko-fi.com/fichteee",
+				"modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/rpg-series-class-origins"
+			}
+		}
 	}
 }

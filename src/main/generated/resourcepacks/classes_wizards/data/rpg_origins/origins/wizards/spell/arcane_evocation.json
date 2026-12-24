@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "wizards:arcane_evocation"
+      },
       "spell_engine:item_model": "wizards:item/spell_scroll/arcane"
     },
     "id": "spell_engine:spell_scroll"

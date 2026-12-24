@@ -90,7 +90,7 @@ public class ClassOriginPackProvider implements DataProvider {
 				JsonArray powers = new JsonArray();
 				powers.add(NS + ":" + mod + "/spell/" + spell);
 				choice.add("powers", powers);
-				choice.add("icon", scrollIcon(mod, c.book()));
+				choice.add("icon", spellIcon(mod, c.book(), spell));
 				choice.addProperty("order", 0);
 				choice.addProperty("impact", 0);
 				choice.add("name", translate("spell." + mod + "." + spell + ".name"));
@@ -158,11 +158,14 @@ public class ClassOriginPackProvider implements DataProvider {
 		return icon;
 	}
 
-	private static JsonObject scrollIcon(String mod, String book) {
+	private static JsonObject spellIcon(String mod, String book, String spell) {
 		JsonObject icon = new JsonObject();
 		icon.addProperty("id", "spell_engine:spell_scroll");
 		JsonObject components = new JsonObject();
 		components.addProperty("spell_engine:item_model", mod + ":item/spell_scroll/" + book);
+		JsonObject customData = new JsonObject();
+		customData.addProperty("origins_se:spell_icon", mod + ":" + spell);
+		components.add("minecraft:custom_data", customData);
 		icon.add("components", components);
 		return icon;
 	}

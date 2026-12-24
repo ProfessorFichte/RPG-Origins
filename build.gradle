@@ -31,6 +31,13 @@ repositories {
 	mavenLocal {
 		content { includeGroup 'com.origins_se' }
 	}
+	ivy {
+		name = 'OriginsXSpellEngineReleases'
+		url = 'https://github.com/ProfessorFichte/Origins-x-Spell-Engine/releases/download'
+		patternLayout { artifact '[revision]-fabric/[module]-fabric-[revision].jar' }
+		metadataSources { artifact() }
+		content { includeGroup 'com.origins_se.github' }
+	}
 }
 
 fabricApi {
@@ -67,7 +74,7 @@ dependencies {
 	implementation "org.quiltmc.parsers:gson:${project.quilt_parsers_version}"
 
 	def originsSe = providers.environmentVariable("CI").isPresent()
-			? "maven.modrinth:${project.origins_se_slug}:${project.origins_se_version}+${project.minecraft_version}-fabric"
+			? "com.origins_se.github:origins-x-spell-engine:${project.origins_se_version}+${project.minecraft_version}"
 			: "com.origins_se:origins-x-spell-engine:${project.origins_se_version}"
 	modImplementation(originsSe) {
 		transitive = false

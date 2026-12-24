@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "elemental_wizards_rpg:wind_windfield"
+      },
       "spell_engine:item_model": "elemental_wizards_rpg:item/spell_scroll/wind"
     },
     "id": "spell_engine:spell_scroll"

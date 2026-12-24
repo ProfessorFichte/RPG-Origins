@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "rogues:mortal_strike"
+      },
       "spell_engine:item_model": "rogues:item/spell_scroll/warrior"
     },
     "id": "spell_engine:spell_scroll"

@@ -10,6 +10,9 @@
   },
   "icon": {
     "components": {
+      "minecraft:custom_data": {
+        "origins_se:spell_icon": "witcher_rpg:battle_trance"
+      },
       "spell_engine:item_model": "witcher_rpg:item/spell_scroll/fencing"
     },
     "id": "spell_engine:spell_scroll"
